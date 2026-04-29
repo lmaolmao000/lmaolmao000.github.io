@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wine on Ubuntu | ATT</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">ATT</span>
+      <span>Awesome Tech Tutorials</span>
+    </a>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a class="active" href="linux.html">Linux tutorials</a>
+      <a href="server-hosting.html">Server hosting</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <div class="section-box">
+    <h1>How to Run Wine on Ubuntu</h1>
+    <p>Wine allows you to run some Windows applications on Linux.</p>
+
+    <h2>Step 1 — Update System</h2>
+
+    <div class="code-shell">
+      <div class="code-shell-header">
+        <span>Update packages</span>
+        <button class="copy-btn">Copy</button>
+      </div>
+<pre><code>$ sudo apt update</code></pre>
+    </div>
+
+    <h2>Step 2 — Install Wine</h2>
+
+    <div class="code-shell">
+      <div class="code-shell-header">
+        <span>Install Wine</span>
+        <button class="copy-btn">Copy</button>
+      </div>
+<pre><code>$ sudo apt install wine</code></pre>
+    </div>
+
+    <h2>Step 3 — Verify Installation</h2>
+
+    <div class="code-shell">
+      <div class="code-shell-header">
+        <span>Check version</span>
+        <button class="copy-btn">Copy</button>
+      </div>
+<pre><code>$ wine --version</code></pre>
+    </div>
+
+    <h2>Step 4 — Run a Program</h2>
+    <p>You can run a Windows executable file using:</p>
+
+    <div class="code-shell">
+      <div class="code-shell-header">
+        <span>Run EXE</span>
+        <button class="copy-btn">Copy</button>
+      </div>
+<pre><code>$ wine program.exe</code></pre>
+    </div>
+
+    <div class="note">
+      Not all Windows applications work perfectly with Wine, but many basic programs run well.
+    </div>
+
+  </div>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <strong>ATT</strong>
+    <small>Wine tutorial</small>
+  </div>
+</footer>
+
+<div class="toast" id="toast">Copied</div>
+<script src="script.js"></script>
+</body>
+</html>

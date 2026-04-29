@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Permissions & Files | ATT</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">ATT</span>
+      <span>Awesome Tech Tutorials</span>
+    </a>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="linux.html">Linux tutorials</a>
+      <a href="server-hosting.html">Server hosting</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <div class="section-box">
+    <h1>Permissions and Files</h1>
+    <p>Understand how Linux controls file access and ownership.</p>
+
+    <h2>Permission Types</h2>
+    <ul>
+      <li>Read (r) – view file</li>
+      <li>Write (w) – modify file</li>
+      <li>Execute (x) – run file</li>
+    </ul>
+
+    <div class="code-shell">
+      <div class="code-shell-header">
+        <span>Commands</span>
+        <button class="copy-btn">Copy</button>
+      </div>
+<pre><code>$ ls -l
+$ chmod 755 file
+$ chown user file</code></pre>
+    </div>
+
+    <h2>Explanation</h2>
+    <ul>
+      <li><b>ls -l</b> – shows permissions</li>
+      <li><b>chmod</b> – changes permissions</li>
+      <li><b>chown</b> – changes owner</li>
+    </ul>
+
+    <h2>Why this matters</h2>
+    <p>
+      File permissions are important for security and proper server operation.
+      Incorrect permissions can cause errors or security issues.
+    </p>
+
+  </div>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <strong>ATT</strong>
+    <small>Linux tutorials</small>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

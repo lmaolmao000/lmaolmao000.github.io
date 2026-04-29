@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Server Hosting Tutorials | ATT</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div><strong>Awesome Tech Tutorials</strong> — server hosting tutorials</div>
+      <div>Home • Linux tutorials • Server hosting tutorials</div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">ATT</span>
+        <span>Awesome Tech Tutorials</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Open menu">Menu</button>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="linux.html">Linux tutorials</a>
+        <a class="active" href="server-hosting.html">Server hosting tutorials</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-card">
+          <div class="kicker">Server hosting tutorials</div>
+          <h1>Set up a Minecraft server and learn the basics of hosting.</h1>
+          <p>
+            This page can cover Java, server files, startup commands, and simple hosting steps for beginner users.
+          </p>
+          <div class="toc">
+            <a href="#minecraft">Minecraft server</a>
+            <a href="#java">Install Java</a>
+            <a href="#more">More hosting tips</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" id="minecraft">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>How to set up a Minecraft server</h2>
+            <p>A basic local/server setup structure that looks great in a tutorial website.</p>
+          </div>
+        </div>
+
+        <div class="section-box">
+          <div class="steps">
+            <div class="step">
+              <h4>1. Install Java</h4>
+              <p>Minecraft servers need Java to run. Install the correct Java version for your server.</p>
+            </div>
+            <div class="step">
+              <h4>2. Download the server file</h4>
+              <p>Get the official server .jar file and place it in a dedicated folder.</p>
+            </div>
+            <div class="step">
+              <h4>3. Run the server once</h4>
+              <p>Start it so the configuration files are generated, then accept the EULA if needed.</p>
+            </div>
+            <div class="step">
+              <h4>4. Start the server again</h4>
+              <p>Use a command line startup command and keep the machine running.</p>
+            </div>
+          </div>
+
+          <div class="code-shell">
+            <div class="code-shell-header">
+              <span>Example startup command</span>
+              <button class="copy-btn" type="button">Copy</button>
+            </div>
+            <pre><code>$ java -Xmx2G -Xms2G -jar server.jar nogui</code></pre>
+          </div>
+
+          <div class="note">
+            For a school page, this is enough detail to look real without becoming too complicated.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="java">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>Install Java for hosting</h2>
+            <p>Useful for both Minecraft and other Java-based tools.</p>
+          </div>
+        </div>
+
+        <div class="section-box">
+          <div class="code-shell">
+            <div class="code-shell-header">
+              <span>Terminal command</span>
+              <button class="copy-btn" type="button">Copy</button>
+            </div>
+            <pre><code>$ sudo apt update
+$ sudo apt install openjdk-17-jre</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Awesome Tech Tutorials (ATT)</strong>
+        <p>Server hosting tutorial section.</p>
+      </div>
+      <small>Simple guides for beginners.</small>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">Copied</div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Install Ubuntu | ATT</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">ATT</span>
+      <span>Awesome Tech Tutorials</span>
+    </a>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a class="active" href="linux.html">Linux tutorials</a>
+      <a href="server-hosting.html">Server hosting</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <div class="section-box">
+    <h1>How to Install Ubuntu</h1>
+    <p>This guide explains how to install Ubuntu using a USB drive.</p>
+
+    <h2>Step 1 — Download Ubuntu</h2>
+    <p>Go to the official Ubuntu website and download the latest ISO file.</p>
+
+    <h2>Step 2 — Create Bootable USB</h2>
+    <p>Use software like Rufus or balenaEtcher to create a bootable USB.</p>
+
+    <h2>Step 3 — Boot into USB</h2>
+    <p>Restart your computer and select the USB device from the boot menu.</p>
+
+    <h2>Step 4 — Install Ubuntu</h2>
+    <p>
+      Follow the installer instructions: choose language, keyboard, timezone,
+      and installation type.
+    </p>
+
+    <h2>Step 5 — First Setup</h2>
+    <p>After installation, log in and update your system.</p>
+
+    <div class="code-shell">
+      <div class="code-shell-header">
+        <span>Update system</span>
+        <button class="copy-btn">Copy</button>
+      </div>
+<pre><code>$ sudo apt update
+$ sudo apt upgrade</code></pre>
+    </div>
+
+    <div class="note">
+      Ubuntu is beginner-friendly and widely used, making it a great choice for learning Linux.
+    </div>
+
+  </div>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <strong>ATT</strong>
+    <small>Ubuntu installation guide</small>
+  </div>
+</footer>
+
+<div class="toast" id="toast">Copied</div>
+<script src="script.js"></script>
+</body>
+</html>
